@@ -1,0 +1,197 @@
+body{
+    margin: 0;
+}
+.hero-section{
+   /*min-height: 100vh;*/
+     background-color: #f99501;
+    background-image: url(/Diwali-wishes/image/orange-backdrop.svg);
+background-size: cover;
+background-repeat: no-repeat;
+}
+.student{
+ max-width: 500px;
+    font-size: 40px;
+    font-family: "Salsa", cursive;
+}
+.jhalar{
+    width: 245px;
+    margin-bottom: -220px;
+}
+.paragraph-and-audio{
+    margin-left:250px ;
+}
+
+audio::-webkit-media-controls-panel{
+  background-color:#FBD8A4;
+}
+.music-container{
+    background-color:#FBD8A4;
+    max-width: max-content;
+    font-size: 15px;
+    font-family: "Salsa", cursive;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
+}
+.laskhmi-ganesha-section{
+     background-color: #f99501;
+     padding-top: 1em;
+     padding-inline: 1rem;
+}
+.section-divider{
+display: flex;
+align-items: center;
+gap: 12px;
+max-width: max-content;
+/*width: 1010px;*/
+margin-inline: auto;
+
+}
+.horizontal-line{
+    background-color:#FBD8A4;
+    height: 4px;
+    width:468px;
+}
+.circle{
+    background-color:#FBD8A4;
+    height: 10px;
+    width: 10px;
+    border-radius: 100%;
+    display: flex;
+    flex-grow: 0;
+flex-shrink: 0;
+}
+.lakshmi-ganesh{
+    max-width: 772px;
+    width: 100%;
+    display: block;
+    margin-inline: auto;
+}
+h2{
+   font-family: 'style script',cursive;
+  font-weight: 400; 
+  font-size: 54px;
+  text-align: center;
+  
+}
+.girl-section{
+    background-color: #f99501;
+    margin-top: -45px;
+}
+.block-section{
+    background-color: white;
+    max-width: 450px;
+   padding: 4rem;
+   border-radius: 24px;
+    
+}
+.block-section p{
+    font-size: 2rem;
+    font-family: "Salsa", cursive;
+}
+.little-girl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.girl{
+   max-width: 240px;
+    margin-left: -5rem;
+}
+.lakshmi-ganesha-card{
+  background-color: #f99501; 
+  padding: 1px ;
+}
+.card-section{
+    background-color: white;
+    padding: 4rem;
+    border-radius: 24px;
+    max-width: 772px;
+    display: block;
+    margin-inline: auto;
+    display: flex;
+}
+.lakshmi-ganesha-card img{
+width: 50%;
+
+}
+.thank-you-text{
+    max-width: 900px;
+    width: 60%;
+    margin-inline: auto;
+    padding-block: 1rem;
+    padding-left: 0;
+    padding-right: 8rem;
+}
+.thank-you-text h2{
+    text-align: left;
+}
+.happy{
+    font-size: 24px;
+    font-family: "Salsa", cursive;
+}
+.my-name{
+    font-size: 16px;
+    text-align: right;
+    font-family: "Salsa", cursive;
+}
+
+@media (max-width:868px){
+    .first-deepak{
+        display: block;
+        margin-left: auto;
+    }
+ .second-deepak,
+ .soulful,
+    .music-icon{
+    display: none;
+ }  
+ .student{
+        font-size: 24px;
+     }
+ .jhalar{
+    margin-bottom: 0;
+}
+.paragraph-and-audio{
+    margin-left: 1rem;
+}
+
+.music-container{
+max-width: max-content;
+}
+.block-section p{
+    font-size: 1.25rem; 
+    font-family: "Salsa", cursive;
+    padding-left: 0.5rem;
+}
+.block-section{
+    max-width: max-content;
+    padding-block: 1rem;
+    margin-left: 2rem;
+    margin-top: 20px;
+        margin-bottom: 20px;
+}
+.girl{
+    max-width:160px; 
+}
+.lakshmi-ganesha-card{
+    padding: 2rem;
+} 
+}
+@media (max-width:540px){
+     
+    .first-deepak{
+        width: 100%;
+        max-width: 280px;
+    }
+.block-section{
+margin-left: 2rem;
+}
+.card-section{
+    max-width: max-content;
+}
+}
+
+

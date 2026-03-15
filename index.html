@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwali-wishes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Salsa&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Salsa&family=Style+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="hero-section">
+        <img class="jhalar" src="Diwali-wishes/image/jhalar.png" >
+        <div class="paragraph-and-audio"><p class="student">Hi,<span id="receiver"></span>
+            <br>
+You mean the world to me...
+So this Diwali, 
+I made something for you!</p>
+<div class="music-container">
+    <img class="music-song" src="Diwali-wishes/music.svg">
+    <span class="soulful">&nbsp;&nbsp;soulful music&nbsp;&nbsp;</span>
+    <img class="music-icon" src="Diwali-wishes/Group.svg" alt="music-icon">
+    <audio src="Diwali-wishes/music/india_happy-indian-fusion-indian-background-music-494849.mp3" controls></audio>
+</div></div>
+<div >
+    <img class="first-deepak" src="Diwali-wishes/image/deepak.svg">
+<img class="second-deepak" src="Diwali-wishes/image/deepak.svg"></div>
+ </section>
+ <section class="laskhmi-ganesha-section">
+    <div class="section-divider">
+        <div class="horizontal-line"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="horizontal-line"></div>
+    </div>
+    <img class="lakshmi-ganesh" src="Diwali-wishes/image/lakshmi maa and ganesh ji.png" alt="lakshmi and ganesh ji">
+<h2>Wishing You a Blessed and Prosperous Deepawali</h2></section>
+<section class="girl-section">
+    <div class="section-divider">
+        <div class="horizontal-line"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="horizontal-line"></div>
+        </div>
+        <div class="little-girl">
+            <div class="block-section">
+            <p>People say, “Diwali is the festival of lights.”</p>
+            <p>You know what, I can feel the positivity and happiness. My goal is to learn web development and I’m learning everyday, even today!</p>
+        </div>    
+        <img class="girl"src="Diwali-wishes/image/little-girl.png" alt="little girl">
+    </div>
+</section>
+<section class="lakshmi-ganesha-card">
+<div class="section-divider">
+        <div class="horizontal-line"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="horizontal-line"></div>
+        </div>
+       <div class="card-section">
+         <img src="Diwali-wishes/image/lakshmi.png" alt="lakshmi">
+        <img src="Diwali-wishes/image/ganesh.png" alt="ganesh">
+    </div>
+    <div class="thank-you-text">
+        <p class="happy">Happy Diwali and, </p>
+    <h2>Thank You For Everything...</h2></div>
+    <p class="my-name">Made with 💜 By <span id="sender"></span></p>
+</section>
+<script>
+const receiverName = document.querySelector("#receiver");
+const senderName = document.querySelector("#sender");
+receiverName.innerText = new URLSearchParams(location.search).get("receiver");
+senderName.innerText = new URLSearchParams(location.search).get("sender") ||'Aryan singh';</script>
+</body>
+</html>
